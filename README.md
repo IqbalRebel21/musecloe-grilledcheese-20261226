@@ -28,7 +28,15 @@ and the trick stated as a repeatable step in the final words.
 
 The winning recipe:
 
-> Mayo outsides of two 1.5cm sourdough slices, fill with 40g grated sharp cheddar and 20g Gruyère, fry low in a dry skillet 3 min a side, flipping onto 1 tbsp scattered cheddar for a lacy cheese skirt.
+> Mayo outsides of two 1.5cm sourdough slices, 1 tsp each, fill 40g grated sharp cheddar, 20g Gruyère, fry on low in dry skillet 3 min, scatter 1 tbsp cheddar, flip onto it 2 min for lacy cheese skirt.
+
+Round 2 polish of the round-1 line (rank 39/2235): same lacy-skirt
+trick, but the mayonnaise gets an amount (1 tsp each), the heat is a
+stove setting (on low), the skirt side gets its own shorter timing
+(2 min after 3 min, so the scattered cheddar laces instead of
+burning), and the sequence is explicit — scatter, then flip onto it.
+The exact round-1 line stays in the polish pool as the benchmark the
+new wording must beat head to head.
 
 ## Run
 
